@@ -1,6 +1,13 @@
-# hand_synt
+<div align="center">
 
-A software-based hand synthesizer. hand_synt maps hand movements to audio using computer vision, without requiring a MIDI controller, gloves, or dedicated hardware.
+# 🎹 hand_synt
+
+**A software-based hand synthesizer using computer vision.**
+
+![Domain](https://img.shields.io/badge/domain-audio-FF6B6B?style=flat-square)
+![Hardware](https://img.shields.io/badge/hardware-none%20required-brightgreen?style=flat-square)
+
+</div>
 
 ## Concept
 
