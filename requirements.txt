@@ -1,0 +1,4 @@
+numpy>=1.24
+mediapipe>=0.10
+PyAudio>=0.2.13
+# OpenCV (cv2) comes in as opencv-contrib-python, a mediapipe dependency.
